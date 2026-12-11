@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "app": "superagent",
+  "platform": "android",
+  "version": "1.0.0",
+  "build": 2,
+  "publishedAt": "2026-12-11T07:44:03Z",
+  "notes": "第一個正式簽章版本（release keystore），含對話分頁與手機開啟對話修正。",
+  "file": {
+    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.0/SuperAgent-android-1.0.0%2B2.apk",
+    "size": 19425447,
+    "sha256": "4f58519d4d2e9de61a81087bd4e44fbc110748389a0e5b0865494f72a7eaa231"
+  }
+}
