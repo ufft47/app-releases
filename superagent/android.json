@@ -2,13 +2,13 @@
   "schema": 1,
   "app": "superagent",
   "platform": "android",
-  "version": "1.0.5",
-  "build": 7,
-  "publishedAt": "2026-12-11T08:24:07Z",
-  "notes": "修正：從啟動提示按「立即更新」後，更新頁會直接開始下載，不用再按一次檢查。",
+  "version": "1.0.6",
+  "build": 8,
+  "publishedAt": "2026-12-11T08:25:35Z",
+  "notes": "驗證用版本：測試啟動提示按「立即更新」後直接下載與安裝。",
   "file": {
-    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.5/SuperAgent-android-1.0.5%2B7.apk",
-    "size": 19426055,
-    "sha256": "60c50df725acd7b235fa9b09b02b50a0ad962fb123c764b283d6b0d26550674f"
+    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.6/SuperAgent-android-1.0.6%2B8.apk",
+    "size": 19426051,
+    "sha256": "b93df282c5ff0096532cf7f49d6ff637d912710db402fb7542be13bff72bb19b"
   }
 }
