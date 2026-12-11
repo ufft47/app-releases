@@ -2,13 +2,13 @@
   "schema": 1,
   "app": "superagent",
   "platform": "android",
-  "version": "1.0.22",
-  "build": 24,
-  "publishedAt": "2026-12-11T10:52:17Z",
-  "notes": "Android 完整驗證：檢查更新（API 無快取）→ 提示 → 下載 → 安裝 → 重啟。",
+  "version": "1.0.23",
+  "build": 25,
+  "publishedAt": "2026-12-11T19:36:38Z",
+  "notes": "外出時若引擎位址是區網 IP，錯誤訊息會說明「只在家裡 Wi-Fi 有效」，並提示改用 VPN（Tailscale）。",
   "file": {
-    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.22/SuperAgent-android-1.0.22%2B24.apk",
-    "size": 19426131,
-    "sha256": "18d42acfc5d40883eb895254adc4cd33276ae93b761e891507bbd336d690ff3e"
+    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.23/SuperAgent-android-1.0.23%2B25.apk",
+    "size": 19426135,
+    "sha256": "1e22adfd9a00e7445699d5643d6e498722e76ea7e9684078264e3ef958752d60"
   }
 }
