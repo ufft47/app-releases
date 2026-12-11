@@ -2,13 +2,13 @@
   "schema": 1,
   "app": "superagent",
   "platform": "windows",
-  "version": "1.0.18",
-  "build": 20,
-  "publishedAt": "2026-12-11T10:35:48Z",
-  "notes": "更新提示同時顯示目前版本與新版本。",
+  "version": "1.0.19",
+  "build": 21,
+  "publishedAt": "2026-12-11T10:37:53Z",
+  "notes": "驗證新版提示：對話框會同時顯示目前版本與新版本。",
   "file": {
-    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.18/SuperAgent-windows-1.0.18%2B20.zip",
-    "size": 13612757,
-    "sha256": "71be6b5ae4be6faee4ecb1d0ba6b00aa60d53fd2475b30759b0f55f1cdbfc67c"
+    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.19/SuperAgent-windows-1.0.19%2B21.zip",
+    "size": 13612754,
+    "sha256": "5b9928cc985d548144e7543328034ad02b5ec4747c242157356f182216515cb7"
   }
 }
