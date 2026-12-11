@@ -2,13 +2,13 @@
   "schema": 1,
   "app": "superagent",
   "platform": "android",
-  "version": "1.0.10",
-  "build": 12,
-  "publishedAt": "2026-12-11T08:51:45Z",
-  "notes": "驗證：更新時直接開啟系統安裝器（不再經過「開啟方式」）。",
+  "version": "1.0.11",
+  "build": 13,
+  "publishedAt": "2026-12-11T09:05:26Z",
+  "notes": "Play Protect 關閉後驗證：App 內下載與安裝全程不插 USB。",
   "file": {
-    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.10/SuperAgent-android-1.0.10%2B12.apk",
+    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.11/SuperAgent-android-1.0.11%2B13.apk",
     "size": 19426135,
-    "sha256": "57cb499284c8a770bca1d9bbf937fc529f4df89da5a499d6292f0836b99d7f04"
+    "sha256": "d60ef7e09f5cbbe59b8e07779006ee9dd67411ff73c335df2e1e8cdc92ab097c"
   }
 }
