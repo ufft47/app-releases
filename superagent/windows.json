@@ -2,13 +2,13 @@
   "schema": 1,
   "app": "superagent",
   "platform": "windows",
-  "version": "1.0.12",
-  "build": 14,
-  "publishedAt": "2026-12-11T09:20:05Z",
-  "notes": "Windows 版線上更新：App 內下載、驗證、換檔後自動重啟。",
+  "version": "1.0.13",
+  "build": 15,
+  "publishedAt": "2026-12-11T09:31:39Z",
+  "notes": "Windows 自動更新驗證：按「立即更新」後應下載、換檔並自動重啟。",
   "file": {
-    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.12/SuperAgent-windows-1.0.12%2B14.zip",
+    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.13/SuperAgent-windows-1.0.13%2B15.zip",
     "size": 13610209,
-    "sha256": "a16bb63ff535ab4cc30c29633ab8b4e87c9d0b0bcf1aa326e814526f96907746"
+    "sha256": "2840739326e4924d9a9a928ceec2ba0c10529c8dfc657e1862bafed5caad08fe"
   }
 }
