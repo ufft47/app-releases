@@ -2,13 +2,13 @@
   "schema": 1,
   "app": "superagent",
   "platform": "android",
-  "version": "1.0.20",
-  "build": 22,
-  "publishedAt": "2026-12-11T10:45:51Z",
-  "notes": "Android：更新提示同時顯示目前版本與新版本；加入 ensureSemantics 讓輔助工具讀得到介面。",
+  "version": "1.0.21",
+  "build": 23,
+  "publishedAt": "2026-12-11T10:50:10Z",
+  "notes": "修正：檢查更新改走 GitHub API（raw CDN 會長時間給舊 manifest，導致看不到新版）。",
   "file": {
-    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.20/SuperAgent-android-1.0.20%2B22.apk",
+    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.21/SuperAgent-android-1.0.21%2B23.apk",
     "size": 19426131,
-    "sha256": "5bed66603b7e8d6b5412dcce6db584421b7fa62d733391acd1a15bb0dcf7ef6f"
+    "sha256": "5a69652aea4f8c8438104dd2180f1bfd16710e0bf32140e2e456acc67fd370e7"
   }
 }
