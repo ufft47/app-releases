@@ -2,13 +2,13 @@
   "schema": 1,
   "app": "superagent",
   "platform": "android",
-  "version": "1.0.7",
-  "build": 9,
-  "publishedAt": "2026-12-11T08:31:47Z",
-  "notes": "修正：Android 的暫存目錄是 code_cache，FileProvider 讀不到，安裝會失敗；現在原生端會先複製到 cache 再交給系統安裝。已下載且驗證通過的 APK 會被重用，不必重下。",
+  "version": "1.0.8",
+  "build": 10,
+  "publishedAt": "2026-12-11T08:33:28Z",
+  "notes": "端到端驗證：App 內按「立即更新」→ 下載 → 驗證 → 系統安裝 → 更新完成，全程不插 USB。",
   "file": {
-    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.7/SuperAgent-android-1.0.7%2B9.apk",
+    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.8/SuperAgent-android-1.0.8%2B10.apk",
     "size": 19426055,
-    "sha256": "2cea63f14e0d572b1114e891677f6bdea25ce37650349967ef694aea1bafcb0b"
+    "sha256": "7bfb248d294b9e6f73bb1daf98beceec5d70c5f870f727ffda95209f849ac785"
   }
 }
