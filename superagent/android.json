@@ -2,13 +2,13 @@
   "schema": 1,
   "app": "superagent",
   "platform": "android",
-  "version": "1.0.2",
-  "build": 4,
-  "publishedAt": "2026-12-11T08:12:02Z",
-  "notes": "測試線上更新：這是用來驗證 App 內自動下載與安裝的版本。",
+  "version": "1.0.3",
+  "build": 5,
+  "publishedAt": "2026-12-11T08:18:00Z",
+  "notes": "修正：啟動時的更新提示沒出現（掛在會被換掉的啟動頁，檢查回來時畫面已卸載）。現在只在主畫面檢查一次。",
   "file": {
-    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.2/SuperAgent-android-1.0.2%2B4.apk",
+    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.3/SuperAgent-android-1.0.3%2B5.apk",
     "size": 19426055,
-    "sha256": "8958b929157bfa03b03ac55de8d91578f3e05009a29083fc1f48f5f2b1e089b1"
+    "sha256": "3406e536979cf66bd8aed76d0bae35892fcf2dc073a1d06b4f289fac709472e3"
   }
 }
