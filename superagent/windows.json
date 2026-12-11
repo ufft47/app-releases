@@ -2,13 +2,13 @@
   "schema": 1,
   "app": "superagent",
   "platform": "windows",
-  "version": "1.0.14",
-  "build": 16,
-  "publishedAt": "2026-12-11T10:02:26Z",
-  "notes": "Windows 線上更新修正：改用 cmd start 啟動換檔腳本（detached 會讓 PowerShell 立刻結束）、由腳本關閉 App 再換檔重啟、manifest 加時間戳避開 CDN 快取。",
+  "version": "1.0.15",
+  "build": 17,
+  "publishedAt": "2026-12-11T10:05:43Z",
+  "notes": "Windows 線上更新：下載、驗證、換檔、自動重啟（最終版）。",
   "file": {
-    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.14/SuperAgent-windows-1.0.14%2B16.zip",
-    "size": 13617223,
-    "sha256": "301c2368ad8ee9e3f36a3c2d3080d1d6e297253b2252d71ae82130b67da5977f"
+    "url": "https://github.com/ufft47/app-releases/releases/download/superagent-v1.0.15/SuperAgent-windows-1.0.15%2B17.zip",
+    "size": 13612342,
+    "sha256": "722f5230af3fc8ae64dcca2d1a9425f59145c10970002969ce54c331ab254342"
   }
 }
